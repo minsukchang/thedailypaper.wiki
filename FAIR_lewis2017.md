@@ -1,0 +1,3 @@
+[Link to Paper (PDF)]( https://s3.amazonaws.com/end-to-end-negotiator/end-to-end-negotiator.pdf )
+
+facebook advertised this work as a “negotiating chatbot” in the media, but more relevant contribution for us I think is “dialogue rollout” where they simulate possible future dialogue paths. Their code and dataset is available online. It’s actually a fun ML paper to read, because it’s not another “we did deep learning with this and it works well” paper
