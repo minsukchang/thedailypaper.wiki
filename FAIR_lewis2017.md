@@ -20,3 +20,5 @@ Tested on 4 methods vs Likelihood & vs Human
 * RL
 * Rollout
 * RL + Rollout
+
+RL+Rollout performs best vs Likelihood, but vs Human it varies
